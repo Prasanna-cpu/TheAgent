@@ -1,8 +1,9 @@
-TheAgent
+## TheAgent
 TheAgent is a Django-based AI application that combines LangGraph multi-agent orchestration, LLM-powered tools, and role-/user-aware authorization to support document management and movie discovery through a conversational interface.
 
 The project uses a supervisor-style agent architecture to route user requests to specialized capabilities. Its document workflow works with application data through Django and LangChain tools, while its movie-discovery workflow uses the TMDB API. Permit.io is integrated to make authorization decisions for user-specific actions.
-Key Features
+
+## Key Features
 - Supervisor-based agent orchestration — coordinates specialized agents and routes requests to the appropriate capability using LangGraph and langgraph-supervisor.
 - Document management — supports document-oriented operations through Django's application layer, Django ORM, and LangChain tools.
 - Movie discovery — connects to the TMDB API to support movie-related queries.
@@ -21,7 +22,8 @@ Configuration	python-decouple
 Experimentation	Jupyter Notebook
 
 
-Architecture Overview
+## Architecture Overview
+
 At a high level, a request flows through the application as follows:
 1. Django application layer receives the request and provides the application context.
 2. Supervisor agent interprets the request and selects the appropriate specialized agent.
@@ -77,7 +79,8 @@ python manage.py runserver
 Open the local URL printed by Django in your terminal.
 Note: The repository keeps its application code under src/. If manage.py is inside that directory, run the migration and server commands from src/ (or pass the appropriate path to manage.py).
 
-Running the Notebooks
+## Running the Notebooks
+
 The repository includes a notebook/ directory for interactive experimentation.
 jupyter notebook
 Select a notebook from the notebook/ directory in the Jupyter interface. Configure any required API credentials in your local environment before executing cells that call external services.
